@@ -2,7 +2,7 @@
 
 Small **D3 v7** playground built with **Vite**, **TypeScript**, and **Vitest**.
 
-**Node:** **20.19+** (Vite 7 and ESLint 9). If you use [mise](https://mise.jdx.dev/), run `mise install` to use [`.mise.toml`](.mise.toml) (`node 20.19.3`).
+**Node:** **22.12+** (Vite 7 / ESLint 9; see `engines` in `package.json`). If you use [mise](https://mise.jdx.dev/), run `mise install` to use [`.mise.toml`](.mise.toml).
 
 ## Scripts
 
