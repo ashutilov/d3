@@ -1,4 +1,6 @@
-export default [
+import type { Birth2011Row } from "./types";
+
+const birthData2011: Birth2011Row[] = [
   {
     region: "Afghanistan",
     births: 1408000,
@@ -1253,3 +1255,5 @@ export default [
     lifeExpectancy: 51
   }
 ];
+
+export default birthData2011;

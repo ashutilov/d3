@@ -1,4 +1,6 @@
-export default [
+import type { BirthMonthRow } from "./types";
+
+const birthData: BirthMonthRow[] = [
   {
     year: 1967,
     month: "January",
@@ -2880,3 +2882,5 @@ export default [
     births: 1889740
   }
 ];
+
+export default birthData;

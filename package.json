@@ -1,26 +1,36 @@
 {
-  "name": "ddd",
+  "name": "d3-sandbox",
+  "private": true,
   "version": "1.0.0",
-  "description": "udemy d3",
-  "main": "test.js",
+  "description": "D3 learning sandbox (Vite + TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "webpack",
-    "dev": "webpack-dev-server"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "vitest",
+    "test:run": "vitest run"
   },
   "author": "lx",
   "license": "ISC",
   "dependencies": {
-    "@babel/polyfill": "^7.7.0",
-    "d3": "^5.12.0"
+    "d3": "^7.9.0"
   },
   "devDependencies": {
-    "@babel/cli": "^7.7.0",
-    "@babel/core": "^7.7.2",
-    "@babel/preset-env": "^7.7.1",
-    "babel-loader": "^8.0.6",
-    "webpack": "^4.41.2",
-    "webpack-cli": "^3.3.10",
-    "webpack-dev-server": "^3.9.0"
+    "@eslint/js": "^9.19.0",
+    "@types/d3": "^7.4.3",
+    "eslint": "^9.19.0",
+    "globals": "^15.14.0",
+    "jsdom": "^26.0.0",
+    "typescript": "~5.7.3",
+    "typescript-eslint": "^8.22.0",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.0"
   }
 }
