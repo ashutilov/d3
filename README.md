@@ -9,8 +9,9 @@ Small **D3 v7** playground built with **Vite**, **TypeScript**, and **Vitest**.
 | Command | Description |
 |--------|-------------|
 | `yarn dev` | Local dev server (default: http://localhost:5173) |
-| `yarn build` | Production build → `dist/` |
-| `yarn preview` | Serve the production build locally |
+| `yarn build` | Production build → `dist/` (`base: /` for local preview) |
+| `yarn build:pages` | Build for GitHub Pages (`base: /d3/`; change in `vite.config.ts` if repo name differs) |
+| `yarn preview` | Serve `dist/` at http://localhost:4173/ (use after `yarn build`) |
 | `yarn lint` | ESLint on `.ts` files |
 | `yarn lint:fix` | ESLint with `--fix` |
 | `yarn typecheck` | TypeScript (`tsc --noEmit`) |
@@ -19,7 +20,9 @@ Small **D3 v7** playground built with **Vite**, **TypeScript**, and **Vitest**.
 
 ## GitHub Pages
 
-This repo is set up for **project pages** (`https://<user>.github.io/<repo>/`). The Vite `base` path in `vite.config.ts` must match your GitHub repository name (currently `/d3/`). Pushes to `main` or `master` run `.github/workflows/pages.yml`, which tests, builds, and deploys via GitHub Actions.
+**One-time setup in the repo on GitHub:** **Settings → Pages → Build and deployment → Source:** choose **GitHub Actions** (not “Deploy from a branch”). Until that is set, pushes will not publish a site.
+
+CI runs on pushes to **`main`** or **`master`** and uses **`yarn build:pages`**. The site URL is **`https://<user>.github.io/<repo>/`** (e.g. if the repo is `d3`, keep `pagesBase` as `/d3/` in `vite.config.ts`). You can also run the workflow manually: **Actions → “Deploy to GitHub Pages” → Run workflow**.
 
 ## Layout
 
